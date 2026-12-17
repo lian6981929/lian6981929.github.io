@@ -533,3 +533,6 @@ dialog.entry-announcement::backdrop{background:rgba(20,32,27,.62)}
 
 
 .cbp-popup-prev::after{content:"‹"}.cbp-popup-next::after{content:"›"}.cbp-popup-close::after{content:"×"}.cbp-popup-prev::after,.cbp-popup-next::after,.cbp-popup-close::after{font:40px/44px sans-serif;color:#fff;display:block;text-align:center}
+
+/* About page banner: three separate lines */
+.legacy-page .about-history-banner .about-history-section{color:#fff;font-size:24px;line-height:1.4;letter-spacing:.12em;margin:12px 0 0}.legacy-page .about-history-banner .vl-hero-subtitle{margin-top:12px;padding:0 16px;line-height:1.6;letter-spacing:.05em}@media(max-width:600px){.legacy-page .about-history-banner .vl-hero-title{font-size:32px}.legacy-page .about-history-banner .about-history-section{font-size:21px;margin-top:8px}.legacy-page .about-history-banner .vl-hero-subtitle{font-size:15px;margin-top:8px}}
