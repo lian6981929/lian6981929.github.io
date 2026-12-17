@@ -100,7 +100,7 @@
 
 async function showEntryAnnouncements(data) {
   // Home entry only: internal pages remain available without repeated dialogs.
-  if (!location.pathname.endsWith('/') && !location.pathname.endsWith('/index.html')) return;
+  if (location.hash || (!location.pathname.endsWith('/') && !location.pathname.endsWith('/index.html'))) return;
   const items = (data.announcements || []).filter(a => a.popup && String(a.title || '').trim());
   if (!items.length) return;
   if (document.readyState === 'loading') {
@@ -109,6 +109,7 @@ async function showEntryAnnouncements(data) {
   if (['loading','playing'].includes(document.documentElement.dataset.lianIntroState)) {
     await new Promise(resolve => document.addEventListener('lian:intro-complete', resolve, {once:true}));
   }
+  if (location.hash) return;
   const dialog = document.createElement('dialog');
   dialog.className = 'entry-announcement';
   dialog.setAttribute('aria-labelledby','entry-announcement-title');
