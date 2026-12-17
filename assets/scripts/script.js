@@ -54,7 +54,7 @@ jQuery.noConflict()(function($) {
         		trigger: 'hover',
         		delay: 0
 			});
-			$('.jarallax').jarallax({
+			$('.jarallax').filter(function(){ return /^url\(/.test(window.getComputedStyle(this).backgroundImage); }).jarallax({
 			    speed: 0.3
 			});
 		},

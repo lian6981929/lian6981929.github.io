@@ -531,3 +531,5 @@ dialog.entry-announcement::backdrop{background:rgba(20,32,27,.62)}
 .entry-announcement .entry-announcement-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 24px;background:#f5f3eb;border-top:1px solid #e6e2d8}
 @media(max-width:600px){dialog.entry-announcement{width:calc(100% - 24px);max-height:calc(100dvh - 24px);border-radius:12px}.entry-announcement .entry-announcement-header,.entry-announcement .entry-announcement-footer{padding:12px 16px}.entry-announcement .entry-announcement-content{padding:20px 16px}.entry-announcement-image{max-height:45dvh}}
 
+
+.cbp-popup-prev::after{content:"‹"}.cbp-popup-next::after{content:"›"}.cbp-popup-close::after{content:"×"}.cbp-popup-prev::after,.cbp-popup-next::after,.cbp-popup-close::after{font:40px/44px sans-serif;color:#fff;display:block;text-align:center}

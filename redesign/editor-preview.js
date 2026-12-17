@@ -5,7 +5,7 @@
     if (!response.ok) return;
     data = await response.json();
   } catch { return; }
-  if ((location.pathname === '/' || location.pathname.endsWith('/index.html')) && data.featuredProducts && Array.isArray(data.products)) {
+  if ((location.pathname.endsWith('/') || location.pathname.endsWith('/index.html')) && data.featuredProducts && Array.isArray(data.products)) {
     for (const [page, id] of Object.entries(data.featuredProducts)) {
       const product = data.products.find(p => p.page === page && p.id === id && p.active);
       if (!product || !/^assets\/img\/(medicine|editor)\/[\w.-]+\.(png|jpg|jpeg|webp)$/i.test(product.image || '')) continue;
